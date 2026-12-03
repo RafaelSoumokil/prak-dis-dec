@@ -1,0 +1,9 @@
+== Request id = 4 (ada) ==
+id             : 4
+kode_golongan  : C1
+nama           : Dewi Lestari
+aktif          : True
+rating_kinerja : 3.40
+
+== Request id = 99 (tidak ada) ==
+Error: StatusCode.NOT_FOUND - Pegawai dengan id 99 tidak ditemukan

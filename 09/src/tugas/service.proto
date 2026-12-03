@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+package kepegawaian;
+
+message PegawaiRequest {
+  int32 id = 1;
+}
+
+message PegawaiResponse {
+  int32 id = 1;
+  string kode_golongan = 2;
+  string nama = 3;
+  bool aktif = 4;
+  float rating_kinerja = 5;
+}
+
+service PegawaiService {
+  rpc GetPegawai (PegawaiRequest) returns (PegawaiResponse);
+}

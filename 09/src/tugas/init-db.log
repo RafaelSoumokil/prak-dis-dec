@@ -1,0 +1,15 @@
+Skema tabel:
+CREATE TABLE pegawai (
+        id INTEGER PRIMARY KEY,
+        kode_golongan CHAR(2),
+        nama VARCHAR(60),
+        aktif BOOLEAN,
+        rating_kinerja FLOAT
+    )
+
+Isi tabel pegawai:
+(1, 'A1', 'Budi Santoso', 1, 3.75)
+(2, 'B2', 'Siti Aminah', 1, 4.2)
+(3, 'A2', 'Rudi Hartono', 0, 2.85)
+(4, 'C1', 'Dewi Lestari', 1, 3.4)
+(5, 'B1', 'Agus Prasetyo', 0, 3.05)
